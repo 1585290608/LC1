@@ -1,6 +1,6 @@
 # Dissertation figure plan
 
-Eleven figures are proposed for the main text, followed by four appendix figures. Captions use provisional numbering. The figure library supplies the vector masters and PNG derivatives where available, plus the three original Critical 0/1/2 PNGs. [Selection and quality report](../research_evidence/dissertation_figures/FIGURE_QA_REPORT.md)
+Eleven figures are proposed for the main text, followed by four appendix figures. Captions use provisional numbering. The figure library supplies the vector masters and PNG derivatives where available, plus the original imported load figures. Supporting figures are also available for the load-modelling chapter. [Selection and quality report](../research_evidence/dissertation_figures/FIGURE_QA_REPORT.md)
 
 ## 1 System architecture
 
@@ -22,14 +22,6 @@ Summarise the annual end-use mix and quantify the scale of the Central electrici
 
 Evidence class **PYTHON_SIMULATION**. Original Central 2025 LST. [PDF](../research_evidence/dissertation_figures/02_Load_Modelling/02_annual_electricity.pdf) · [PNG](../research_evidence/dissertation_figures/02_Load_Modelling/02_annual_electricity.png) · [monthly_baseline.csv](../research_evidence/temperature_driven_load_calibration/monthly_baseline.csv)
 
-### 03 Monthly electricity by end use
-
-Show when each end use contributes energy throughout the year, using the same total as Figure 02.
-
-**Figure X (proposed 03).** Monthly Central electricity consumption by end use in fixed 2025 LST (MWh per calendar month). Each segment integrates the saved one-hour mean electrical power. The end uses are identical to those in the annual breakdown and the monthly totals sum to 763.901 MWh. Heating and cooling follow the original calendar schedules.
-
-Evidence class **PYTHON_SIMULATION**. Original Central 2025 LST. [PDF](../research_evidence/dissertation_figures/02_Load_Modelling/03_monthly_electricity.pdf) · [PNG](../research_evidence/dissertation_figures/02_Load_Modelling/03_monthly_electricity.png) · [monthly_baseline.csv](../research_evidence/temperature_driven_load_calibration/monthly_baseline.csv)
-
 ### 03a Monthly electricity composition by load group
 
 Use the 100% view to show seasonal changes in composition alongside Figure 03.
@@ -37,6 +29,14 @@ Use the 100% view to show seasonal changes in composition alongside Figure 03.
 **Figure X (proposed 03a).** Monthly shares of Central electricity demand in fixed 2025 LST. Each segment is its group's energy divided by the total electricity for that calendar month, including EV charging and other Auxiliary electricity. Critical 0 is command and communications (600 kWh/day), Critical 1 combines dedicated C4ISR cooling and medical refrigeration (240 kWh/day), and Critical 2 is security lighting (72 kWh/day). The three groups are a presentation breakdown of the existing modelled Critical tier. The dispatch priority remains the same.
 
 Evidence class **PYTHON_SIMULATION** (presentation of saved outputs). Original Central 2025 LST. [PNG](../research_evidence/dissertation_figures/02_Load_Modelling/LC1_monthly_critical012_share_percent.png) · [Supporting CSV](../research_evidence/dissertation_figures/02_Load_Modelling/data/LC1_monthly_critical012_breakdown.csv)
+
+### 03b Mean daily electricity by load group
+
+Shows seasonal demand by end use on a daily basis, removing the effect of month length.
+
+**Figure X (proposed 03b).** Mean daily electricity demand by load group for the LC1 Original Central scenario in fixed 2025 LST (kWh/day). Each cell is the saved monthly group energy divided by its calendar days. The groups are Critical, electric space heating, non-critical cooling, other Auxiliary demand, and scheduled EV charging. The labels round to whole kWh/day. These data describe modelled camp electricity demand.
+
+Evidence class **PYTHON_SIMULATION** (presentation of saved output). [PDF](../research_evidence/dissertation_figures/02_Load_Modelling/LC1_monthly_end_use_heatmap_kWh_per_day.pdf) · [PNG](../research_evidence/dissertation_figures/02_Load_Modelling/LC1_monthly_end_use_heatmap_kWh_per_day.png) · [Supporting CSV](../research_evidence/dissertation_figures/02_Load_Modelling/data/LC1_monthly_end_use_heatmap_kWh_per_day.csv)
 
 ### 04 Low, Central and High demand
 
@@ -105,6 +105,32 @@ Close by summarising the native component verdicts by dimension and showing that
 **Figure X (proposed 10).** Reported acceptance status for the MDT 1.4.2513.0 component fixtures and the locked integrated D1 gate. Aggregate energy, each fixture’s event/state verdict and visible fixed hourly output are scored separately. The DG 24 h event timer agrees while direct tank state remains inconclusive. The 24 h PV/wind tests concern available-power inputs, and B1/B2 end SOC is derived. D1 is NO-GO and the integrated native test was not run.
 
 Evidence class **NATIVE_MDT_EVIDENCE_STATUS**. Stage 8 synthetic component fixtures; MDT 1.4.2513.0; gates 2026. [PDF](../research_evidence/dissertation_figures/08_Model_Validation/10_native_validation_scope.pdf) · [PNG](../research_evidence/dissertation_figures/08_Model_Validation/10_native_validation_scope.png) · [BESS_VALIDATION_STATUS.json](../week8/t17_bess_native_v1/BESS_VALIDATION_STATUS.json) · [PV_WIND_VALIDATION_STATUS.json](../week8/t17_pv_wind_native_v1/PV_WIND_VALIDATION_STATUS.json) · [D1_GATE_STATUS.json](../week8/t17_dg_bess_native_v1/D1_GATE_STATUS.json)
+
+## Supporting load figures
+
+### 03 Monthly electricity by end use
+
+Show when each end use contributes energy throughout the year, using the same total as Figure 02.
+
+**Figure X (proposed 03).** Monthly Central electricity consumption by end use in fixed 2025 LST (MWh per calendar month). Each segment integrates the saved one-hour mean electrical power. The end uses are identical to those in the annual breakdown and the monthly totals sum to 763.901 MWh. Heating and cooling follow the original calendar schedules.
+
+Evidence class **PYTHON_SIMULATION**. Original Central 2025 LST. [PDF](../research_evidence/dissertation_figures/02_Load_Modelling/03_monthly_electricity.pdf) · [PNG](../research_evidence/dissertation_figures/02_Load_Modelling/03_monthly_electricity.png) · [monthly_baseline.csv](../research_evidence/temperature_driven_load_calibration/monthly_baseline.csv)
+
+### S03 Monthly electricity by five load groups
+
+Use when the discussion needs absolute energy in MWh per calendar month for the same grouped loads as Figure 03b.
+
+**Figure X (proposed S03).** Monthly electricity demand by five load groups for the LC1 Original Central scenario in fixed 2025 LST (MWh/month). Other Auxiliary demand excludes electric space heating and non-critical cooling, which appear separately. The labels show totals to one decimal place. Values derive from the saved Central monthly demand.
+
+Evidence class **PYTHON_SIMULATION** (presentation of saved output). [PDF](../research_evidence/dissertation_figures/02_Load_Modelling/LC1_monthly_end_use_stacked_MWh.pdf) · [PNG](../research_evidence/dissertation_figures/02_Load_Modelling/LC1_monthly_end_use_stacked_MWh.png) · [Supporting CSV](../research_evidence/dissertation_figures/02_Load_Modelling/data/LC1_monthly_end_use_stacked_MWh.csv)
+
+### S04 Mean daily electricity by demand scenario
+
+Use in supporting material when the Central annual mean reference line helps interpret Figure 04.
+
+**Figure X (proposed S04).** Mean daily electricity demand by calendar month for the saved LC1 Low, Central and High demand scenarios in fixed 2025 LST (kWh/day). The dashed line denotes the Central annual mean, approximately 2,092.88 kWh/day, calculated from annual energy divided by 365. The curves describe modelled scenarios rather than observed site demand.
+
+Evidence class **PYTHON_SIMULATION** (presentation of saved output). [PDF](../research_evidence/dissertation_figures/02_Load_Modelling/LC1_low_central_high_daily_demand_lines.pdf) · [PNG](../research_evidence/dissertation_figures/02_Load_Modelling/LC1_low_central_high_daily_demand_lines.png) · [Supporting CSV](../research_evidence/dissertation_figures/02_Load_Modelling/data/LC1_monthly_energy_2025_source.csv)
 
 ## Appendix
 

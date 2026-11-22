@@ -14,13 +14,13 @@ Evidence class **CONCEPTUAL**. Central winter 2025 LST. [SVG](01_System_Architec
 
 Evidence class **PYTHON_SIMULATION**. Original Central 2025 LST. [PDF](02_Load_Modelling/02_annual_electricity.pdf) · [PNG](02_Load_Modelling/02_annual_electricity.png) · [monthly_baseline.csv](../../research_evidence/temperature_driven_load_calibration/monthly_baseline.csv)
 
-**Figure X (proposed 03).** Monthly Central electricity consumption by end use in fixed 2025 LST (MWh per calendar month). Each segment integrates the saved one-hour mean electrical power. The end uses are identical to those in the annual breakdown and the monthly totals sum to 763.901 MWh. Heating and cooling follow the original calendar schedules.
-
-Evidence class **PYTHON_SIMULATION**. Original Central 2025 LST. [PDF](02_Load_Modelling/03_monthly_electricity.pdf) · [PNG](02_Load_Modelling/03_monthly_electricity.png) · [monthly_baseline.csv](../../research_evidence/temperature_driven_load_calibration/monthly_baseline.csv)
-
 **Figure X (proposed 03a).** Monthly shares of Central electricity demand in fixed 2025 LST. Each segment is its group's energy divided by the total electricity for that calendar month, including EV charging and other Auxiliary electricity. Critical 0 is command and communications (600 kWh/day), Critical 1 combines dedicated C4ISR cooling and medical refrigeration (240 kWh/day), and Critical 2 is security lighting (72 kWh/day). The three groups are a presentation breakdown of the existing modelled Critical tier. The dispatch priority remains the same.
 
 Evidence class **PYTHON_SIMULATION** (presentation of saved outputs). Original Central 2025 LST. [PNG](02_Load_Modelling/LC1_monthly_critical012_share_percent.png) · [Supporting CSV](02_Load_Modelling/data/LC1_monthly_critical012_breakdown.csv)
+
+**Figure X (proposed 03b).** Mean daily electricity demand by load group for the LC1 Original Central scenario in fixed 2025 LST (kWh/day). Each cell is the saved monthly group energy divided by its calendar days. The groups are Critical, electric space heating, non-critical cooling, other Auxiliary demand, and scheduled EV charging. The labels round to whole kWh/day. These data describe modelled camp electricity demand.
+
+Evidence class **PYTHON_SIMULATION** (presentation of saved output). [PDF](02_Load_Modelling/LC1_monthly_end_use_heatmap_kWh_per_day.pdf) · [PNG](02_Load_Modelling/LC1_monthly_end_use_heatmap_kWh_per_day.png) · [Supporting CSV](02_Load_Modelling/data/LC1_monthly_end_use_heatmap_kWh_per_day.csv)
 
 **Figure X (proposed 04).** Mean daily electricity demand by month for the frozen Low, Central and High study cases (2025 LST). Monthly electricity is divided by the number of days in each month. The three scenarios vary auxiliary utilisation and illustrative EV journey assumptions. They describe research demand bounds rather than statistical confidence intervals.
 
@@ -61,6 +61,20 @@ Evidence class **PYTHON_SIMULATION**. Central Original vs synthetic HDH, 15.5°C
 **Figure X (proposed 10).** Reported acceptance status for the MDT 1.4.2513.0 component fixtures and the locked integrated D1 gate. Aggregate energy, each fixture’s event/state verdict and visible fixed hourly output are scored separately. The DG 24 h event timer agrees while direct tank state remains inconclusive. The 24 h PV/wind tests concern available-power inputs, and B1/B2 end SOC is derived. D1 is NO-GO and the integrated native test was not run.
 
 Evidence class **NATIVE_MDT_EVIDENCE_STATUS**. Stage 8 synthetic component fixtures; MDT 1.4.2513.0; gates 2026. [PDF](08_Model_Validation/10_native_validation_scope.pdf) · [PNG](08_Model_Validation/10_native_validation_scope.png) · [BESS_VALIDATION_STATUS.json](../../week8/t17_bess_native_v1/BESS_VALIDATION_STATUS.json) · [PV_WIND_VALIDATION_STATUS.json](../../week8/t17_pv_wind_native_v1/PV_WIND_VALIDATION_STATUS.json) · [D1_GATE_STATUS.json](../../week8/t17_dg_bess_native_v1/D1_GATE_STATUS.json)
+
+## Supporting load figures
+
+**Figure X (proposed 03).** Monthly Central electricity consumption by end use in fixed 2025 LST (MWh per calendar month). Each segment integrates the saved one-hour mean electrical power. The end uses are identical to those in the annual breakdown and the monthly totals sum to 763.901 MWh. Heating and cooling follow the original calendar schedules.
+
+Evidence class **PYTHON_SIMULATION**. Original Central 2025 LST. [PDF](02_Load_Modelling/03_monthly_electricity.pdf) · [PNG](02_Load_Modelling/03_monthly_electricity.png) · [monthly_baseline.csv](../../research_evidence/temperature_driven_load_calibration/monthly_baseline.csv)
+
+**Figure X (proposed S03).** Monthly electricity demand by five load groups for the LC1 Original Central scenario in fixed 2025 LST (MWh/month). Other Auxiliary demand excludes electric space heating and non-critical cooling, which appear separately. The labels show totals to one decimal place. Values derive from the saved Central monthly demand.
+
+Evidence class **PYTHON_SIMULATION** (presentation of saved output). [PDF](02_Load_Modelling/LC1_monthly_end_use_stacked_MWh.pdf) · [PNG](02_Load_Modelling/LC1_monthly_end_use_stacked_MWh.png) · [Supporting CSV](02_Load_Modelling/data/LC1_monthly_end_use_stacked_MWh.csv)
+
+**Figure X (proposed S04).** Mean daily electricity demand by calendar month for the saved LC1 Low, Central and High demand scenarios in fixed 2025 LST (kWh/day). The dashed line denotes the Central annual mean, approximately 2,092.88 kWh/day, calculated from annual energy divided by 365. The curves describe modelled scenarios rather than observed site demand.
+
+Evidence class **PYTHON_SIMULATION** (presentation of saved output). [PDF](02_Load_Modelling/LC1_low_central_high_daily_demand_lines.pdf) · [PNG](02_Load_Modelling/LC1_low_central_high_daily_demand_lines.png) · [Supporting CSV](02_Load_Modelling/data/LC1_monthly_energy_2025_source.csv)
 
 ## Appendix
 
