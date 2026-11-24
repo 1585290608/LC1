@@ -10,6 +10,7 @@ Cardiff University EN3400 · Hybrid Microgrids for Defence Applications · Writi
 | [Methodology](Methodology.md) | Fifteen source-linked methods sections with equations, worked examples, units, verification and evidence boundaries. |
 | [Results](Results.md) | Draft numerical findings from the saved simulations and component benchmarks. |
 | [Supervisor review](Supervisor_Review.md) | Review agenda, key findings, four existing figures and five open decisions. |
+| [Week 8 review evidence](Week_8_Review_Evidence.md) | Demand and 20% margin calculations, January diesel reconciliation and the scoped MDT load-priority diagnostic. |
 | [Figure plan](Figure_Plan.md) | Eleven main-text and four appendix figures with English captions and source links. |
 | [Evidence register](Evidence_Register.csv) | Parameter and result locators, source commit and SHA-256, evidence class and status. |
 | [Writing roadmap](Writing_Roadmap.md) | Chapter order, available evidence and dependencies for drafting. |

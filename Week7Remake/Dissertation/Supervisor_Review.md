@@ -25,10 +25,12 @@ Numerical assurance includes the 143-test regression, six closed-form fixtures w
 
 ## Decisions requested
 
+[Week 8 review evidence](Week_8_Review_Evidence.md) sets out the Central 20% margin under two definitions, reconciles the saved January diesel figures and records the latest synthetic MDT priority result. For the margin, confirm annual energy or hourly peak power and whole-camp or Critical demand. For resilience, agree the required outage duration and allowable Critical ENS.
+
 1. **Representative case.** Approve the 120-person conceptual boundary, fuel stock, end-use inventory and mixed evidence basis, or identify a replacement design envelope and permissible data.
 2. **Critical service.** Confirm which command, cooling, medical and security services belong in the Critical tier, and whether the dissertation criterion should be expressed as hourly ENS/EA, a maximum interruption time, or both. No field interruption threshold is assumed.
 3. **Physical validation scope.** Determine whether commissioned or laboratory evidence for Grid-forming control, Black-start and UPS transfer is required for EN3400. If required, agree what equipment access and measurement evidence would count.
-4. **Native D1 scope.** Decide whether reporting the strict D1 gate and existing component evidence is sufficient. A limited 1 h follow-on is a separate scope choice conditional on equivalent settings, observable signals and explicit approval.
+4. **Native D1 scope.** Decide whether the strict D1 gate, component evidence and separate one-hour load-priority diagnostic are sufficient for this term. The latest diagnostic verifies the shortfall allocation for its fixture and leaves switch timing inconclusive.
 5. **Economic scope.** Decide whether the conditional service-matched 20-year cash proxy meets the project requirement or whether a fully documented HOMER or equivalent NPC study must be added.
 
 The [writing roadmap](Writing_Roadmap.md) assigns drafting priorities to these decisions. Course submission format and assessment requirements should be checked against the authorised Cardiff brief.
