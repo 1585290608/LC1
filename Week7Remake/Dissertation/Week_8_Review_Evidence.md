@@ -12,7 +12,9 @@
 
 The totals were recalculated from three fixed-LST series of 8,760 one-hour values. They include scheduled EV charging and calendar-based electric heating. The profiles use engineering assumptions and literature comparators. Annual and per-tier site measurements remain unavailable. [Low series](../week7/outputs/low_load_8760.csv) · [Central series](../week7/outputs/central_load_8760.csv) · [High series](../week7/outputs/high_load_8760.csv) · [Load evidence audit](../research_evidence/load_evidence_sprint/LOAD_EVIDENCE_AUDIT.md)
 
-Applying 1.20 to Central whole-camp demand gives an illustrative annual supply target of **916.68 MWh/year** or an hourly peak-power target of **234.11 kW**. These are calculated requirements. The intended metric, demand boundary and test duration await supervisor confirmation. Capability against the targets has yet to be assessed.
+Applying 1.20 to Central whole-camp demand gives an illustrative annual supply target of **916.68 MWh/year** or an hourly peak-power target of **234.11 kW**. The intended metric, demand boundary and test duration await supervisor confirmation.
+
+The 25 November follow-up screens six options against gross annual wind and solar resource potential and Critical service at 120% of normal Critical demand in sampled outages. It also reports daily EV mileage and charging demand. Delivered annual energy and whole-camp peak capability remain open. [Follow-up evidence](../research_evidence/week8_review_20261125/README.md)
 
 ## January outage results and diesel reconciliation
 

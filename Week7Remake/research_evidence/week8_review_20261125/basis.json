@@ -1,0 +1,15 @@
+{
+  "annual_scheduled_central_kwh": 763901.095464,
+  "annual_target_gross_generation_kwh": 916681.3145568,
+  "critical_peak_kw": 41.0,
+  "stress_peak_kw": 49.199999999999996,
+  "500l_generator_operating_h_at_100_kw": 17.849462997172193,
+  "500l_generator_operating_h_at_41_kw": 35.82751773366955,
+  "outage_count": 24,
+  "fuel_case_count": 4,
+  "tol": 1e-07,
+  "annual_scope": "2025 gross PV + wind potential, before curtailment; no grid imports or diesel included",
+  "outage_scope": "Four starts, hourly S3-v2 Python, dynamic EV, 100 kW DG, 90 kW PCS, 70% opening BESS SOC and 2,000 L fuel; no delivery in candidate screen.",
+  "battery_scope": "Constant power, loss at 0.8944 discharge efficiency, battery only; 10% floor assumed accessible for critical service.",
+  "note": "No new native MDT runs or full annual dispatch. E and F are illustrative capacity extrapolations on frozen weather inputs."
+}

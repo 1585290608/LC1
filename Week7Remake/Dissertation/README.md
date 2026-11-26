@@ -11,6 +11,7 @@ Cardiff University EN3400 · Hybrid Microgrids for Defence Applications · Writi
 | [Results](Results.md) | Draft numerical findings from the saved simulations and component benchmarks. |
 | [Supervisor review](Supervisor_Review.md) | Review agenda, key findings, four existing figures and five open decisions. |
 | [Week 8 review evidence](Week_8_Review_Evidence.md) | Demand and 20% margin calculations, January diesel reconciliation and the scoped MDT load-priority diagnostic. |
+| [Week 8 follow-up evidence](../research_evidence/week8_review_20261125/README.md) | Daily EV mileage and charging, the six-option screen, and the initial battery charge and fuel sensitivities. |
 | [Figure plan](Figure_Plan.md) | Eleven main-text and four appendix figures with English captions and source links. |
 | [Evidence register](Evidence_Register.csv) | Parameter and result locators, source commit and SHA-256, evidence class and status. |
 | [Writing roadmap](Writing_Roadmap.md) | Chapter order, available evidence and dependencies for drafting. |

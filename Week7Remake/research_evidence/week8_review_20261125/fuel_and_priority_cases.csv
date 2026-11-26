@@ -1,0 +1,5 @@
+scenario,critical_only,fuel_delivered_l,fuel_consumed_l,fuel_left_l,dg_operating_hours,first_empty_by_hour,first_critical_shortfall_interval_h,critical_ENS_kwh,total_ENS_on_requested_loads_kwh
+no delivery,False,0.0,2000.0000000000018,0.0,99.08523701699103,103,118,259.5777377315485,6555.4014352668
+500 L at h96,False,500.0,2500.0,0.0,134.25349002982708,138,150,146.15801108123685,4546.33057001837
+500 L at h120,False,500.0,2500.000000000001,0.0,130.99120462096843,103,118,208.62012097664876,3565.818990094961
+critical load only,True,0.0,609.6647789506787,1390.3352210493213,54.0,,,0.0,0.0
