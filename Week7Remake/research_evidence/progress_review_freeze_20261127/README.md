@@ -1,0 +1,22 @@
+# LC1 Progress Review evidence snapshot
+
+27 November 2026. This snapshot summarises deterministic simulations for a hypothetical 120-person support camp. The normal year is the frozen 2025 fixed Local Solar Time (LST) input. The results refer to synthetic demand, modelled power and energy, and assumed equipment. [Study method](../../Dissertation/Methodology.md) · [Historical model lineage](../../../Initial%20Draft/docs/scenario-index.md)
+
+| Claim | Numerical result and scope |
+| --- | --- |
+| Historical Week 8 screening | All six candidates passed at 24 and 72 h with hourly Critical demand raised by 20%. C, D, E and F passed 168 h across the four selected starts. E and F also cleared the 120% gross resource screen. These runs used 70% opening stationary battery state of charge (SOC), 2,000 L finite fuel and dynamic EV feedback. |
+| Week 9 reference candidate E | PV 150 kW, wind 200 kW, DG 100 kW, BESS 600 kWh DC and PCS 90 kW AC. E reaches 120.12% gross annual renewable potential. It records zero Critical energy not supplied (ENS) over the four sampled 168 h starts, while worst Auxiliary ENS is 113.28 kWh. |
+| Week 9 counterexample G | Gross annual resource reaches 132.43% of normal-year Central electricity, yet the July 168 h run with V2G OFF contains 20.218 kWh Critical ENS in the hour beginning 3 July 00:00 LST. |
+| Conditional emergency V2G | The number of matched A–F cases with zero Critical ENS moves from 18/24 OFF to 21/24 ON. Six ON cases export from vehicle storage. E has no EV export in either mode. |
+| Renewable recovery | R1 has no recovery in eight A/E cases. In F July R2, 29.973 kWh AC of renewable spill replenishes vehicle SOC after 24.278 kWh AC of export. Critical ENS remains 9.813 kWh because the shortfall comes earlier. |
+| July start-command diagnostic | In G, moving one command from 3 July 00:00 to 2 July 23:00 LST with the same 1 h modelled delay changes Critical ENS from 20.218 kWh to 0. Auxiliary ENS falls by 24.000 kWh, diesel rises by 19.438 L, runtime rises by 1 h and curtailment rises by 16.603 kWh. The intervention uses knowledge of the earlier saved event. |
+
+Week 9 operates with healthy equipment, non-binding DG fuel, a 75% BESS opening SOC and a 30% enforced reserve. It suspends routine EV charging and traction in the outage. V2G is a modelled connection and export policy, with 5 kW per connected vehicle, a 25 kW shared interface and individually protected SOC. The 65% opening state and 40% ordinary/45% emergency floors describe the central policy assumptions. The 30 kW, 7.5 kWh ideal UPS and assumed AC reference establish the numerical energy boundary. The 1 h start delay remains an engineering assumption. A candidate's nameplate and pre-dispatch renewable availability describe different quantities from usable stored energy and AC electricity actually delivered to load.
+
+The denominator for the annual resource screen is 763,901.095464 kWh of normal-year Central electricity, including scheduled EV charging. The 120% and 130% levels are two study comparisons. **Full-year delivered energy is NOT RUN.** **Integrated native MDT D1 is NO-GO / NOT RUN.** **A generalisable predictive DG controller is NOT RUN.** Actual equipment startup and transfer remain unverified, and final economic optimisation is deferred. Historical methods and numerical verifications remain separately documented. [Week 8 source release](../week8_review_20261125/README.md) · [Native component results and D1 gate](../../week8/README.md)
+
+[Aggregate results](AGGREGATE_RESULTS.csv) · [Provenance by source ID](AGGREGATE_PROVENANCE.csv) · [File digests](SHA256SUMS.csv)
+
+[Matched V2G](figures/03_matched_v2g_service.png) · [Annual and monthly resource](figures/06_annual_and_monthly_resource.png) · [July DG event](figures/01_Option_G_July_Hourly_Event.png) · [168 h DG trade-offs](figures/02_Option_G_168h_Service_Tradeoffs.png)
+
+The aggregate provenance table names versioned public sources or identifies the checked local scientific record by basename, case selector and SHA-256. The public snapshot provides numerical traceability at the stated aggregate level. Independently replaying the private Week 9 or Task 4 traces requires the authorised research evidence and runner. AI assistance supported scripting, evidence extraction, numerical checking and document drafting. The reported findings arise from the versioned inputs, saved outputs and recorded verification checks.

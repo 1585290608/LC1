@@ -1,0 +1,81 @@
+study,scenario,metric,value,unit,condition_or_denominator,source_ids
+Week 7 synthetic demand,LOW,annual_demand,682535.156465,kWh AC,2025 fixed LST; 8760 h; normal-year scheduled EV charging included,W702 T202
+Week 7 synthetic demand,LOW,peak_hourly_demand,172.143478,kW AC,Hourly average; hypothetical site,T202
+Week 7 synthetic demand,CENTRAL,annual_demand,763901.095464,kWh AC,2025 fixed LST; 8760 h; normal-year scheduled EV charging included,W702 T202
+Week 7 synthetic demand,CENTRAL,peak_hourly_demand,195.091304,kW AC,Hourly average; hypothetical site,T202
+Week 7 synthetic demand,HIGH,annual_demand,871656.369552,kWh AC,2025 fixed LST; 8760 h; normal-year scheduled EV charging included,W702 T202
+Week 7 synthetic demand,HIGH,peak_hourly_demand,225.0,kW AC,Hourly average; hypothetical site,T202
+Historical calendar outage,A January 24 h,Critical_ENS,0.0,kWh AC,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 24 h,Critical_EA,100.0,percent,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 24 h,Total_ENS,3.1044718108100184,kWh AC,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 24 h,diesel,363.9428174876691,L,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 72 h,Critical_ENS,0.0,kWh AC,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 72 h,Critical_EA,100.0,percent,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 72 h,Total_ENS,1073.7018496575442,kWh AC,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 72 h,diesel,1414.7832076089917,L,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 168 h,Critical_ENS,259.5777377315485,kWh AC,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 168 h,Critical_EA,95.9339326796436600,percent,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 168 h,Total_ENS,6555.4014352668,kWh AC,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Historical calendar outage,A January 168 h,diesel,2000.0000000000018,L,Dynamic EV feedback; unscaled Critical; 70% opening SOC; 2000 L finite fuel; Total ENS includes EV requests,T101 T102
+Week 8 historical outage,A worst 168 h,Critical_ENS,1182.0289227991382,kWh AC,4 starts; +20% hourly Critical; dynamic EV; 70% opening BESS; 2000 L finite fuel,W801 W802
+Week 8 historical outage,B worst 168 h,Critical_ENS,274.2485355748303,kWh AC,4 starts; +20% hourly Critical; dynamic EV; 70% opening BESS; 2000 L finite fuel,W801 W802
+Week 8 historical outage,C worst 168 h,Critical_ENS,2.1316282072803006e-14,kWh AC,4 starts; +20% hourly Critical; dynamic EV; 70% opening BESS; 2000 L finite fuel,W801 W802
+Week 8 historical outage,D worst 168 h,Critical_ENS,2.1316282072803006e-14,kWh AC,4 starts; +20% hourly Critical; dynamic EV; 70% opening BESS; 2000 L finite fuel,W801 W802
+Week 8 historical outage,E worst 168 h,Critical_ENS,7.105427357601002e-15,kWh AC,4 starts; +20% hourly Critical; dynamic EV; 70% opening BESS; 2000 L finite fuel,W801 W802
+Week 8 historical outage,F worst 168 h,Critical_ENS,7.105427357601002e-15,kWh AC,4 starts; +20% hourly Critical; dynamic EV; 70% opening BESS; 2000 L finite fuel,W801 W802
+Week 8 historical DG unavailable,C,worst_168h_Critical_ENS,1778.2847962549172,kWh AC,DG unavailable; four starts; historical contingency branch,W803
+Week 8 historical DG unavailable,E,worst_168h_Critical_ENS,813.8261651792267,kWh AC,DG unavailable; four starts; historical contingency branch,W803
+Week 8 historical DG unavailable,F,worst_168h_Critical_ENS,722.0188786841272,kWh AC,DG unavailable; four starts; historical contingency branch,W803
+Week 9 gross resource,E,renewable_to_demand_ratio,120.12365848536794,percent,2025 gross wind and PV over 763901.095464 kWh Central normal-year AC demand; annual service NOT RUN,W905
+Week 9 gross resource,E,annual_potential,917625.94308116,kWh AC potential,Pre-dispatch and before curtailment/storage losses,W905
+Week 9 healthy outages,E,worst_168h_Critical_ENS,0.0,kWh AC,V2G OFF; unscaled Central; 75% opening BESS; DG fuel non-binding; 4 starts,W906
+Week 9 healthy outages,E,worst_168h_Auxiliary_ENS,113.27628036906965,kWh AC,V2G OFF; unscaled Central; 75% opening BESS; DG fuel non-binding; 4 starts,W906
+Week 9 gross resource,F,renewable_to_demand_ratio,125.19733154333605,percent,2025 gross wind and PV over 763901.095464 kWh Central normal-year AC demand; annual service NOT RUN,W905
+Week 9 gross resource,F,annual_potential,956383.7871512402,kWh AC potential,Pre-dispatch and before curtailment/storage losses,W905
+Week 9 healthy outages,F,worst_168h_Critical_ENS,34.091081716055,kWh AC,V2G OFF; unscaled Central; 75% opening BESS; DG fuel non-binding; 4 starts,W906
+Week 9 gross resource,G,renewable_to_demand_ratio,132.42772009075634,percent,2025 gross wind and PV over 763901.095464 kWh Central normal-year AC demand; annual service NOT RUN,W905
+Week 9 gross resource,G,annual_potential,1011616.8044712873,kWh AC potential,Pre-dispatch and before curtailment/storage losses,W905
+Week 9 healthy outages,G,worst_168h_Critical_ENS,20.218050929744134,kWh AC,V2G OFF; unscaled Central; 75% opening BESS; DG fuel non-binding; 4 starts,W906
+Week 9 matched V2G,OFF,case_count,24,cases,A–F × four fixed-LST 2025 starts; 168 h; non-binding diesel; routine EV charging and traction suspended,W901 W902
+Week 9 matched V2G,OFF,zero_Critical_ENS_cases,18,cases,A–F × four fixed-LST 2025 starts; 168 h; non-binding diesel; routine EV charging and traction suspended,W901 W902
+Week 9 matched V2G,OFF,positive_EV_export_cases,0,cases,A–F × four fixed-LST 2025 starts; 168 h; non-binding diesel; routine EV charging and traction suspended,W901 W902
+Week 9 matched V2G,ON,case_count,24,cases,A–F × four fixed-LST 2025 starts; 168 h; non-binding diesel; routine EV charging and traction suspended,W901 W902
+Week 9 matched V2G,ON,zero_Critical_ENS_cases,21,cases,A–F × four fixed-LST 2025 starts; 168 h; non-binding diesel; routine EV charging and traction suspended,W901 W902
+Week 9 matched V2G,ON,positive_EV_export_cases,6,cases,A–F × four fixed-LST 2025 starts; 168 h; non-binding diesel; routine EV charging and traction suspended,W901 W902
+Week 9 recovery R1,A and E,positive_recovery_cases,0,of 8 cases,Separated recovery policy; 4 starts per design at 168 h,W902
+Week 9 recovery R2,F July,EV_export,24.277862898285765,kWh AC,168 h; 3 July Critical ENS precedes first recovery on 4 July; no role in eliminating earlier ENS,W903 W904
+Week 9 recovery R2,F July,curtailed_renewable_AC_taken,29.972670244797232,kWh AC,168 h; 3 July Critical ENS precedes first recovery on 4 July; no role in eliminating earlier ENS,W903 W904
+Week 9 recovery R2,F July,Critical_ENS,9.813218817769236,kWh AC,168 h; 3 July Critical ENS precedes first recovery on 4 July; no role in eliminating earlier ENS,W903 W904
+Task 4 DG hindsight diagnostic,G-JULY-REPRODUCED,critical_ens_kwh,20.218050929744134,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-REPRODUCED,auxiliary_ens_kwh,60.96402089803397,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-REPRODUCED,diesel_l,312.1923779565609,L,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-REPRODUCED,dg_start_count,3,count,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-REPRODUCED,dg_operating_h,22.0,h,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-REPRODUCED,bess_min_soc,0.3,SOC fraction,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-REPRODUCED,ups_use_kwh_ac,7.500000000000001,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-REPRODUCED,renewable_curtailment_kwh_ac,10368.910519175359,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-REPRODUCED,ev_discharge_kwh_ac,0.0,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-EARLY-START,critical_ens_kwh,0.0,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-EARLY-START,auxiliary_ens_kwh,36.96402089803397,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-EARLY-START,diesel_l,331.6304674674009,L,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-EARLY-START,dg_start_count,3,count,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-EARLY-START,dg_operating_h,23.0,h,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-EARLY-START,bess_min_soc,0.3,SOC fraction,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-EARLY-START,ups_use_kwh_ac,0.0,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-EARLY-START,renewable_curtailment_kwh_ac,10385.513965002685,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,G-JULY-EARLY-START,ev_discharge_kwh_ac,0.0,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,EARLY-MINUS-BASELINE,critical_ens_kwh,-20.218050929744134,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,EARLY-MINUS-BASELINE,auxiliary_ens_kwh,-24.0,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,EARLY-MINUS-BASELINE,diesel_l,19.438089510839973,L,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,EARLY-MINUS-BASELINE,dg_start_count,0,count,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,EARLY-MINUS-BASELINE,dg_operating_h,1.0,h,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,EARLY-MINUS-BASELINE,bess_min_soc,0.0,SOC fraction,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,EARLY-MINUS-BASELINE,ups_use_kwh_ac,-7.500000000000001,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,EARLY-MINUS-BASELINE,renewable_curtailment_kwh_ac,16.60344582732614,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 DG hindsight diagnostic,EARLY-MINUS-BASELINE,ev_discharge_kwh_ac,0.0,kWh AC,"1 July start; 168 h, V2G OFF; G; 1 h modelled delay retained; only one start-command timing changed",T401 T402 T403
+Task 4 hourly diagnostic,3 July 00:00 LST,baseline_critical_demand_kwh,41.0,kWh AC,One-hour interval of G July; exact saved numbers,T403
+Task 4 hourly diagnostic,3 July 00:00 LST,baseline_bess_discharge_kwh_ac,13.281949070255864,kWh AC,One-hour interval of G July; exact saved numbers,T403
+Task 4 hourly diagnostic,3 July 00:00 LST,baseline_ups_use_kwh_ac,7.500000000000001,kWh AC,One-hour interval of G July; exact saved numbers,T403
+Task 4 hourly diagnostic,3 July 00:00 LST,baseline_critical_ens_kwh,20.218050929744134,kWh AC,One-hour interval of G July; exact saved numbers,T403
+Task 4 hourly diagnostic,3 July 00:00 LST,early_dg_generated_kwh,65.0,kWh AC,One-hour interval of G July; exact saved numbers,T403
+Task 4 hourly diagnostic,3 July 00:00 LST,early_critical_ens_kwh,0.0,kWh AC,One-hour interval of G July; exact saved numbers,T403
